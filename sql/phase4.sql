@@ -69,7 +69,7 @@ CREATE TABLE IF NOT EXISTS `realrpg_orders` (
     `ordered_by_identifier` VARCHAR(60) NOT NULL,
     `pickup_point_id` INT DEFAULT NULL,
     `delivery_time` INT NOT NULL DEFAULT 5,
-    `delivered_at` TIMESTAMP DEFAULT NULL,
+    `delivered_at` DATETIME DEFAULT NULL,
     `created_at` TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
     `updated_at` TIMESTAMP DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
     INDEX `idx_business` (`business_id`),

@@ -33,11 +33,10 @@ CREATE TABLE IF NOT EXISTS `realrpg_applications` (
     `review_notes` TEXT DEFAULT NULL,
     `rank_id` INT DEFAULT NULL,
     `submitted_at` TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
-    `reviewed_at` TIMESTAMP DEFAULT NULL,
+    `reviewed_at` DATETIME DEFAULT NULL,
     INDEX `idx_business` (`business_id`),
     INDEX `idx_applicant` (`applicant_identifier`),
     INDEX `idx_status` (`status`),
-    UNIQUE KEY `unique_pending_app` (`business_id`, `applicant_identifier`, `status`),
     FOREIGN KEY (`business_id`) REFERENCES `realrpg_businesses`(`business_id`) ON DELETE CASCADE
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
